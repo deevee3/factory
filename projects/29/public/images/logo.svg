@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="OnlyHere Cincinnati: a neighborhood block stamp with a red pin inside a white block">
+  <rect x="4" y="4" width="56" height="56" fill="#334155"/>
+  <rect x="12" y="12" width="40" height="40" fill="#F8F9FA"/>
+  <line x1="12" y1="12" x2="12" y2="52" stroke="#7A4F33" stroke-width="2"/>
+  <line x1="52" y1="12" x2="52" y2="52" stroke="#7A4F33" stroke-width="2"/>
+  <circle cx="32" cy="27" r="7" fill="#C8102E"/>
+  <path d="M32 34 L32 43" stroke="#C8102E" stroke-width="4" stroke-linecap="round"/>
+  <line x1="20" y1="46" x2="44" y2="46" stroke="#2E7D32" stroke-width="3" stroke-linecap="round"/>
+</svg>
