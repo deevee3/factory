@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- PlainPage mark: a plain square, one black horizontal line (a typed
+       page), and a small hand-drawn asterisk (the human mark). -->
+  <rect x="4" y="4" width="56" height="56" fill="#f6f4ef" stroke="#111111" stroke-width="2"/>
+  <line x1="12" y1="30" x2="52" y2="30" stroke="#111111" stroke-width="3"/>
+  <g stroke="#c94f4f" stroke-width="2" stroke-linecap="round">
+    <line x1="41" y1="40" x2="47" y2="46"/>
+    <line x1="47" y1="40" x2="41" y2="46"/>
+    <line x1="44" y1="39" x2="44" y2="47"/>
+  </g>
+</svg>
