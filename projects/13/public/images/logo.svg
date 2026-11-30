@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Rampwork mark: a bold diagonal ramp with a stamped checkmark.
+       Concrete #22262A, Signal Orange #FF6B35, Paper #F4F1EA, Real Green #2E7D32. -->
+  <rect width="64" height="64" rx="12" fill="#22262A"/>
+  <path d="M8 52 L32 24 L56 52" fill="none" stroke="#FF6B35" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M25 30 L33 40 L47 20" fill="none" stroke="#2E7D32" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
