@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Stumble Deck: five cards stacked with one tilted out of the stack, and a compass needle pointing off-axis">
+  <rect x="4" y="4" width="56" height="56" rx="10" fill="#22313A"/>
+  <g fill="#F7F4EF">
+    <rect x="10" y="36" width="26" height="13" rx="3"/>
+    <rect x="12" y="33" width="26" height="13" rx="3"/>
+    <rect x="14" y="30" width="26" height="13" rx="3"/>
+    <rect x="16" y="27" width="26" height="13" rx="3"/>
+  </g>
+  <rect x="18" y="24" width="26" height="13" rx="3" fill="#2F6B55" transform="rotate(-16 31 30.5)"/>
+  <circle cx="47" cy="16" r="8" fill="#F2A654"/>
+  <line x1="47" y1="16" x2="54" y2="9" stroke="#22313A" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="47" cy="16" r="2.5" fill="#22313A"/>
+</svg>
