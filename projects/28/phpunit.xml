@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         colors="true"
+         cacheResult="false">
+    <testsuites>
+        <testsuite name="Feature">
+            <directory>tests/Feature</directory>
+        </testsuite>
+    </testsuites>
+    <source>
+        <include>
+            <directory>app</directory>
+        </include>
+    </source>
+    <php>
+        <env name="APP_ENV" value="testing"/>
+        <!-- Throwaway key for the test suite only; not a real credential. -->
+        <env name="APP_KEY" value="base64:P9TKecsNJnnts5v/DvbtZqO2SpKae8fy5mobmXSDo1A="/>
+        <env name="APP_NAME" value="OwnPack"/>
+        <env name="APP_URL" value="http://localhost:8000"/>
+        <!-- Tests run disconnected from the shared Postgres: local SQLite. -->
+        <env name="SHARED_DB_ENABLED" value="false"/>
+        <env name="DB_CONNECTION" value="sqlite"/>
+        <env name="DB_SCHEMA" value="ownpack"/>
+        <env name="SESSION_DRIVER" value="array"/>
+        <!-- Deliberately empty so checkout takes the "not configured" path and
+           no test ever reaches the real Stripe or WorkOS APIs. -->
+        <env name="STRIPE_SECRET" value=""/>
+        <env name="STRIPE_WEBHOOK_SECRET" value=""/>
+        <env name="WORKOS_CLIENT_ID" value=""/>
+        <env name="WORKOS_API_KEY" value=""/>
+        <env name="MAIL_HOST" value="localhost"/>
+    </php>
+</phpunit>

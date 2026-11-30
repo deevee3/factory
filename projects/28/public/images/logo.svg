@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- OwnPack mark: a square keyhole in a solid box, with a download arrow
+       cut into the key. "Owned software you can take home."
+       Palette: Ink #121418, Amber #F2B705, Slate #2F4858, Paper #F7F4EF. -->
+  <rect width="64" height="64" rx="12" fill="#2F4858"/>
+  <!-- The keyhole: round head plus the stem, cut in Paper. -->
+  <circle cx="32" cy="23" r="12" fill="#F7F4EF"/>
+  <path d="M24 32h16l-6 22H30z" fill="#F7F4EF"/>
+  <!-- The download arrow cut into the key. -->
+  <path d="M32 13v15" fill="none" stroke="#F2B705" stroke-width="4" stroke-linecap="round"/>
+  <path d="M25 21l7 8 7-8" fill="none" stroke="#F2B705" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Ink rim so the mark reads as a solid box, not a flat icon. -->
+  <rect width="64" height="64" rx="12" fill="none" stroke="#121418" stroke-width="2"/>
+</svg>
