@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Handmark: a hand-stamped seal with an uneven camel line and ink bleed">
+  <!-- Handmark mark: ink square, a stamped seal pressed a little off-centre,
+       a freehand camel line with one uneven hump, and an ink bleed where the
+       stamp bit too hard. Ink #171717, paper #f4f1ea, rust #d94f35, moss #2f5d5a. -->
+  <rect width="64" height="64" fill="#171717"/>
+  <circle cx="33" cy="31" r="22" fill="#f4f1ea"/>
+  <circle cx="33" cy="31" r="22" fill="none" stroke="#171717" stroke-width="2"/>
+  <!-- freehand camel: the line is not straight, the hump is lopsided -->
+  <path d="M14 42 L20 40 L24 31 L29 22 L34 30 L38 29 L44 40 L49 38"
+        fill="none" stroke="#d94f35" stroke-width="3"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- the stamp bit too hard: ink bleed at the hump -->
+  <circle cx="29" cy="22" r="3.5" fill="#d94f35"/>
+  <!-- margin note in pencil -->
+  <line x1="14" y1="50" x2="24" y2="49" stroke="#2f5d5a" stroke-width="2"/>
+  <line x1="14" y1="53" x2="21" y2="53" stroke="#2f5d5a" stroke-width="1.5"/>
+</svg>
