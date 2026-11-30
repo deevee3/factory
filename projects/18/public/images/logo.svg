@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Quiet Den: a closed door with a leaf-shaped keyhole">
+  <rect x="5" y="3" width="54" height="58" rx="7" fill="#172018"/>
+  <rect x="12" y="9" width="40" height="47" rx="4" fill="#3F5E4F"/>
+  <rect x="12" y="9" width="40" height="47" rx="4" fill="none" stroke="#F4E8D8" stroke-width="2"/>
+  <!-- Leaf-shaped keyhole: the door is closed, but the room is warm. -->
+  <path d="M32 20c7 5 7 15 0 20-7-5-7-15 0-20z" fill="#D97706"/>
+  <circle cx="32" cy="40" r="4" fill="#D97706"/>
+  <path d="M32 40l5 12H27z" fill="#D97706"/>
+</svg>
