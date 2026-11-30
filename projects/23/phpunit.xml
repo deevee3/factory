@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         colors="true"
+>
+    <testsuites>
+        <testsuite name="Feature">
+            <directory>tests</directory>
+        </testsuite>
+    </testsuites>
+    <php>
+        <env name="APP_ENV" value="testing"/>
+        <env name="APP_KEY" value="base64:oWrm4yWmSzpTvkCTmHJLRnKwrFG9xPtNA1VWpjkuQkE="/>
+        <env name="APP_URL" value="http://localhost"/>
+        <env name="SHARED_DB_ENABLED" value="false"/>
+        <env name="DB_CONNECTION" value="sqlite"/>
+        <env name="DB_DATABASE" value=":memory:"/>
+        <env name="SESSION_DRIVER" value="array"/>
+        <env name="CACHE_STORE" value="array"/>
+        <env name="QUEUE_CONNECTION" value="sync"/>
+        <env name="WORKOS_CLIENT_ID" value=""/>
+        <env name="WORKOS_API_KEY" value=""/>
+        <env name="WORKOS_REDIRECT_URL" value="http://localhost/authenticate"/>
+        <env name="STRIPE_KEY" value="pk_test_your_publishable_key"/>
+        <env name="STRIPE_SECRET" value=""/>
+        <env name="STRIPE_WEBHOOK_SECRET" value=""/>
+    </php>
+</phpunit>

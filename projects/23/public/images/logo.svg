@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- CareLoop mark: a looped care ribbon forming a C, with a dot for the
+       parent and a dot for the helper. Brand: Warm Sage, Care Amber,
+       Slate Ink, Paper Cream. -->
+  <rect width="64" height="64" rx="14" fill="#24333B"/>
+  <path d="M46 15 A 22 22 0 1 0 46 49" fill="none" stroke="#7A8B7A" stroke-width="9" stroke-linecap="round"/>
+  <path d="M41 22 A 13 13 0 1 0 41 42" fill="none" stroke="#D9822B" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="49" cy="13" r="4" fill="#D9822B"/>
+  <circle cx="49" cy="51" r="4" fill="#7A8B7A"/>
+</svg>
