@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- WarmSignal mark: a single rounded signal arc and a small square tag.
+       Warm Amber #F2A65A on Trust Slate #233138, tag in Signal Green #3E7C64. -->
+  <rect width="64" height="64" rx="14" fill="#233138"/>
+  <path d="M12 42a20 20 0 0 1 20-20 20 20 0 0 1 20 20" fill="none" stroke="#F2A65A" stroke-width="4" stroke-linecap="round"/>
+  <rect x="27" y="44" width="10" height="10" rx="2" fill="#3E7C64"/>
+</svg>
