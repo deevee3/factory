@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         colors="true"
+>
+    <testsuites>
+        <testsuite name="Feature">
+            <directory>tests/Feature</directory>
+        </testsuite>
+    </testsuites>
+    <source>
+        <include>
+            <directory>app</directory>
+        </include>
+    </source>
+    <php>
+        <env name="APP_ENV" value="testing"/>
+        <!-- Tests run against local SQLite (the kit's disconnected mode), never the shared iMac Postgres. -->
+        <env name="SHARED_DB_ENABLED" value="false"/>
+        <env name="DB_CONNECTION" value="sqlite"/>
+        <env name="SESSION_DRIVER" value="array"/>
+        <env name="CACHE_STORE" value="array"/>
+        <env name="QUEUE_CONNECTION" value="array"/>
+        <!-- Placeholder Stripe keys: billing stays honest in tests, no real credentials are stored here. -->
+        <env name="STRIPE_KEY" value="pk_test_your_publishable_key"/>
+        <env name="STRIPE_SECRET" value="sk_test_your_stripe_secret_here"/>
+        <env name="STRIPE_PRICE_BUSINESS_LISTING" value="price_your_business_listing_price_id"/>
+        <env name="STRIPE_PRICE_CINCINNATI_PACK" value="price_your_cincinnati_pack_price_id"/>
+    </php>
+</phpunit>

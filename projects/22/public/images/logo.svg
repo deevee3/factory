@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Handmade Cincinnati: a hand-stamped square seal with a thumbprint,
+       a short street line, and a small analog clock face. -->
+  <rect width="64" height="64" rx="8" fill="#A8442D"/>
+  <rect x="5" y="5" width="54" height="54" rx="6" fill="none" stroke="#F4F1E8" stroke-width="2"/>
+  <!-- Thumbprint -->
+  <g fill="none" stroke="#F4F1E8" stroke-width="2" stroke-linecap="round">
+    <path d="M14 30c0-8 6-14 14-14"/>
+    <path d="M18 34c0-6 4-10 10-10"/>
+    <path d="M22 38c0-4 3-6 6-6"/>
+  </g>
+  <!-- Street line -->
+  <path d="M10 48h44" stroke="#4C7A5C" stroke-width="3" stroke-linecap="round"/>
+  <path d="M18 48v4M32 48v4M46 48v4" stroke="#4C7A5C" stroke-width="2" stroke-linecap="round"/>
+  <!-- Analog clock face -->
+  <circle cx="47" cy="18" r="8" fill="#F4F1E8" stroke="#1F2426" stroke-width="1.5"/>
+  <path d="M47 18l-3 3M47 18l4-2" stroke="#1F2426" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
