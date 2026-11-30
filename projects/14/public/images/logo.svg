@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="One Confident Pick: a plate, a fork pointing at one dot">
+  <!-- Ink plate -->
+  <circle cx="32" cy="32" r="30" fill="#12100e"/>
+  <!-- Plate rim, sage -->
+  <circle cx="32" cy="32" r="24" fill="none" stroke="#7f8c8b" stroke-width="2"/>
+  <!-- Fork: handle, head, three tines, in warm amber -->
+  <g stroke="#f4b942" stroke-width="3" fill="none" stroke-linecap="round">
+    <line x1="6" y1="32" x2="20" y2="32"/>
+    <line x1="20" y1="24" x2="20" y2="40"/>
+    <line x1="20" y1="24" x2="26" y2="24"/>
+    <line x1="20" y1="32" x2="26" y2="32"/>
+    <line x1="20" y1="40" x2="26" y2="40"/>
+  </g>
+  <!-- The one pick -->
+  <circle cx="36" cy="32" r="5" fill="#f4b942"/>
+  <!-- Paper highlight -->
+  <circle cx="36" cy="32" r="5" fill="none" stroke="#f7f4ef" stroke-width="1"/>
+</svg>
