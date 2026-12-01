@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="UndoLedger: a closed ledger book with a curved undo arrow stamped across it">
+  <rect x="6" y="10" width="44" height="44" rx="6" fill="#142133"/>
+  <rect x="12" y="16" width="32" height="32" rx="4" fill="#F6F7F9"/>
+  <path d="M16 24h24M16 31h24M16 38h18" stroke="#3E5C76" stroke-width="2" stroke-linecap="round"/>
+  <rect x="50" y="10" width="8" height="44" rx="3" fill="#F2A654"/>
+  <path d="M40 20a11 11 0 1 1-13 9" fill="none" stroke="#F2A654" stroke-width="4" stroke-linecap="round"/>
+  <path d="M40 20l-6-2M40 20l1 6" fill="none" stroke="#F2A654" stroke-width="4" stroke-linecap="round"/>
+</svg>
