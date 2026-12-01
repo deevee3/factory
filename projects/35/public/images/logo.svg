@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Third Place Commons">
+  <circle cx="32" cy="32" r="30" fill="#F5EFE6"/>
+  <!-- doorway arc -->
+  <path d="M12 46 A 20 20 0 0 1 52 46" fill="none" stroke="#1F5F66" stroke-width="5" stroke-linecap="round"/>
+  <!-- path arc -->
+  <path d="M16 38 A 16 16 0 0 1 48 38" fill="none" stroke="#B23A48" stroke-width="4" stroke-linecap="round"/>
+  <!-- bench arc -->
+  <path d="M20 30 A 12 12 0 0 1 44 30" fill="none" stroke="#F4B350" stroke-width="4" stroke-linecap="round"/>
+  <line x1="22" y1="30" x2="22" y2="42" stroke="#F4B350" stroke-width="3" stroke-linecap="round"/>
+  <line x1="42" y1="30" x2="42" y2="42" stroke="#F4B350" stroke-width="3" stroke-linecap="round"/>
+</svg>
