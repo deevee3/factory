@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Second Act Engine mark: a rising arc over an hourglass. The lower half
+       of the hourglass is filled (time already spent), the upper half open
+       (the second act still ahead). Ember Amber on Warm Paper. -->
+  <rect width="64" height="64" rx="14" fill="#172026"/>
+  <path d="M18 14h28l-14 18-14-18z" fill="none" stroke="#E5632B" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M18 50h28l-14-18-14 18z" fill="#E5632B" stroke="#E5632B" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M6 32c8-14 20-18 28-18" fill="none" stroke="#4C7A58" stroke-width="3" stroke-linecap="round"/>
+  <path d="M34 14l8-6 2 8" fill="none" stroke="#4C7A58" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
