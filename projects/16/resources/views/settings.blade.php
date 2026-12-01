@@ -6,7 +6,7 @@
     <div class="card">
         <h1>Account and season</h1>
         <p class="muted">
-            Identity comes from Albert Pass (WorkOS). {{ config('theme.name') }} stores only the
+            Identity comes from Albert Pass. {{ config('theme.name') }} stores only the
             co-op name and season dates in {{ config('factory.schema') }}.lobster_profiles.
         </p>
 

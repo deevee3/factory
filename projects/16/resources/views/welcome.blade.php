@@ -87,6 +87,6 @@
         <p>
             <a class="button" href="{{ route('login') }}">Sign in with Albert Pass</a>
         </p>
-        <p class="muted">Sign-in is through the shared Albert Pass WorkOS application. Harbor Lobster Co-op members pilot the season plan first.</p>
+        <p class="muted">Sign-in is through the shared Albert Pass application. Harbor Lobster Co-op members pilot the season plan first.</p>
     </div>
 @endsection

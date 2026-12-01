@@ -8,7 +8,7 @@
         <p class="muted">
             Checkout runs through Stripe (Cashier) with this app's own
             <code>STRIPE_PRICE_MONTHLY</code> and <code>STRIPE_PRICE_SEASON</code> price IDs.
-            Sign-in stays on the shared Albert Pass WorkOS application.
+            Sign-in stays on the shared Albert Pass application.
         </p>
 
         <p>
