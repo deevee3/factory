@@ -1,0 +1,23 @@
+/node_modules
+/public/build
+/public/hot
+/public/storage
+# Generated export and case-study files
+/storage/app/public/exports/
+/storage/app/public/case-studies/
+/storage/*.key
+/vendor
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+docker-compose.override.yml
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/.idea
+/.vscode
+/storage/framework/views/*.php
+/storage/logs/*.log
+database/*.sqlite

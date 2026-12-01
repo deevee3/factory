@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- AdLoop mark: a circular arrow (the creative-testing loop) with a spark
+     inside (the ad burn rate). Palette: Ember #FF6B35, Charcoal #1F2937, Paper #F6F3EE. -->
+  <rect width="64" height="64" rx="14" fill="#1F2937"/>
+  <g fill="none" stroke="#FF6B35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 14a18 18 0 0 1 18 18"/>
+    <path d="M32 50a18 18 0 0 1-18-18"/>
+    <path d="M46 26l4 6-4 6"/>
+    <path d="M18 38l-4-6 4-6"/>
+  </g>
+  <path d="M32 22c2 6 4 8 10 10-6 2-8 4-10 10-2-6-4-8-10-10 6-2 8-4 10-10z" fill="#F6F3EE"/>
+</svg>
