@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- ToolRank mark: a bracket glyph (a ranked tool card) with one Signal
+       Amber rank dot inside. Graphite #14181C, Amber #F2A65A, Paper #F7F4EF. -->
+  <rect width="64" height="64" rx="12" fill="#14181C"/>
+  <path d="M24 12h-10v40h10M40 12h10v40h-10" fill="none" stroke="#F7F4EF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="32" r="7" fill="#F2A65A"/>
+</svg>
