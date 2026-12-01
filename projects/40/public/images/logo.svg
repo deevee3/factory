@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Tether mark: two rings interlocked like a knot, with the daily
+       check-in line running through them. Warm Amber on Deep Slate,
+       Sage accent — from the branding section of PRD.md. -->
+  <rect width="64" height="64" rx="14" fill="#22313A"/>
+  <g fill="none" stroke="#F4A261" stroke-width="4">
+    <circle cx="23" cy="32" r="11"/>
+    <circle cx="41" cy="32" r="11"/>
+  </g>
+  <line x1="8" y1="32" x2="56" y2="32" stroke="#7A9E8E" stroke-width="3" stroke-linecap="round"/>
+</svg>

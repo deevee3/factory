@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         colors="true"
+>
+    <testsuites>
+        <testsuite name="Unit">
+            <directory>tests/Unit</directory>
+        </testsuite>
+        <testsuite name="Feature">
+            <directory>tests/Feature</directory>
+        </testsuite>
+    </testsuites>
+    <source>
+        <include>
+            <directory>app</directory>
+        </include>
+    </source>
+    <php>
+        <env name="APP_ENV" value="testing"/>
+        <env name="APP_KEY" value="base64:2vl9HtvZQ2gWu0YqzJ3o0BkFh5cXk1E7F2pQ4R6S8Tu="/>
+        <env name="APP_NAME" value="Tether"/>
+        <env name="APP_URL" value="http://localhost:8080"/>
+        <env name="CACHE_STORE" value="array"/>
+        <env name="SESSION_DRIVER" value="array"/>
+        <env name="QUEUE_CONNECTION" value="sync"/>
+        <env name="SHARED_DB_ENABLED" value="false"/>
+        <env name="DB_CONNECTION" value="sqlite"/>
+        <env name="SQLITE_DB" value=":memory:"/>
+        <env name="DB_SCHEMA" value="tether"/>
+        <env name="WORKOS_CLIENT_ID" value="client_test_placeholder"/>
+        <env name="WORKOS_API_KEY" value="replace-with-the-shared-albert-pass-api-key"/>
+        <env name="WORKOS_CALLBACK_URL" value="http://localhost:8080/authenticate"/>
+        <env name="STAFF_EMAILS" value="den-staff@example.com,staff@example.com"/>
+        <env name="STRIPE_KEY" value="replace-with-your-stripe-publishable-key"/>
+        <env name="STRIPE_SECRET" value="replace-with-your-stripe-secret-key"/>
+        <env name="STRIPE_WEBHOOK_SECRET" value="replace-with-your-stripe-webhook-secret"/>
+        <env name="STRIPE_PRICE_PILOT" value="replace-with-this-apps-stripe-price-id"/>
+    </php>
+</phpunit>
