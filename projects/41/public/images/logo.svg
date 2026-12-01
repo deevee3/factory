@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- OwnPath mark: a keyhole cut into a rising bar chart, the bars forming a
+      path upward. Brand palette: Rust #C34A36, Slate #2F3B45, Paper #F6F4EF, Moss #4F7A5E. -->
+  <rect width="64" height="64" rx="12" fill="#2F3B45"/>
+  <rect x="8" y="44" width="12" height="12" rx="3" fill="#C34A36"/>
+  <rect x="24" y="32" width="12" height="24" rx="3" fill="#C34A36"/>
+  <rect x="40" y="20" width="12" height="36" rx="3" fill="#4F7A5E"/>
+  <!-- Keyhole: circle above a tapered slot, cut through the tallest bar. -->
+  <circle cx="46" cy="26" r="6" fill="#F6F4EF"/>
+  <path d="M42 32 L50 32 L47 44 L45 44 Z" fill="#F6F4EF"/>
+</svg>
