@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="SignalTeardown: a red radar sweep over a checkout cart with a broken shipping line">
+  <rect x="4" y="4" width="56" height="56" fill="#111827"/>
+  <path d="M32 32 L56 20 A26 26 0 0 1 56 44 Z" fill="#E63946" opacity="0.35"/>
+  <path d="M32 32 L50 24 A20 20 0 0 1 50 40" fill="none" stroke="#E63946" stroke-width="2"/>
+  <path d="M32 32 L44 28 A14 14 0 0 1 44 36" fill="none" stroke="#E63946" stroke-width="2"/>
+  <circle cx="32" cy="32" r="3" fill="#E63946"/>
+  <path d="M12 24 h6 l4 14 h11" fill="none" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="22" cy="44" r="3" fill="#F4F1EA"/>
+  <circle cx="31" cy="44" r="3" fill="#F4F1EA"/>
+  <line x1="12" y1="52" x2="24" y2="52" stroke="#7C9A66" stroke-width="2"/>
+  <line x1="30" y1="52" x2="42" y2="52" stroke="#E63946" stroke-width="2" stroke-dasharray="4 3"/>
+</svg>
