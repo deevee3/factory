@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Still Here mark: a steady vertical line (sustained attention) with a small
+       dot at the centre (the moment of return). Ink line, Ember dot. -->
+  <line x1="32" y1="6" x2="32" y2="58" stroke="#14232C" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="7" fill="#E45735"/>
+</svg>
